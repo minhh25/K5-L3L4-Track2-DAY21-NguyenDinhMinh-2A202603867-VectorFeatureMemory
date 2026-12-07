@@ -1,0 +1,56 @@
+{
+  "paysim": {
+    "source": "PaySim (Lopez-Rojas, Elmir, Axelsson 2016), CC-BY-SA-4.0, HF mirror kohdified/synthetic-financial-data",
+    "rows_all_types": 6362620,
+    "fraud_all_types": 8213,
+    "rows_transfer_cashout": 2770409,
+    "fraud_transfer_cashout": 8213,
+    "fraud_rate": 0.00296,
+    "transfer_share": 0.1924,
+    "fraud_by_type": {
+      "CASH_OUT": 4116,
+      "TRANSFER": 4097
+    },
+    "fraud_rate_by_week": {
+      "0": 0.00225,
+      "1": 0.00149,
+      "2": 0.00335,
+      "3": 0.01881,
+      "4": 0.02815
+    },
+    "subset_rows": 100000,
+    "subset_fraud": 8213,
+    "legit_weight": 30.094,
+    "subset_seed": 21
+  },
+  "branch": {
+    "rows": 200000,
+    "path": "data/bank/tx-branch.parquet",
+    "fidelity": {
+      "fraud_rate": {
+        "paysim": 0.00296,
+        "generated": 0.00297
+      },
+      "transfer_share": {
+        "paysim": 0.1924,
+        "generated": 0.19
+      },
+      "ks_log_amount_legit": 0.0053,
+      "drained_share_legit": {
+        "paysim": 0.4265,
+        "generated": 0.4277
+      },
+      "ks_log_amount_fraud": 0.0324,
+      "drained_share_fraud": {
+        "paysim": 0.9755,
+        "generated": 0.9798
+      },
+      "customers": 70021,
+      "rows_per_customer_mean": 2.86,
+      "branch_share_max_min": [
+        0.1906,
+        0.00175
+      ]
+    }
+  }
+}
