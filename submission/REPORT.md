@@ -131,3 +131,7 @@ Năm lý do chọn:
 **Vận hành:** giả định luồng thẻ chạy 24/7, đề xuất tối thiểu cấp 3 theo TT 09, Điều 5 khoản 4 điểm c; xét cấp 4 theo khoản 5, lấy cấp cao nhất theo khoản 7. Đề xuất xếp vector liên kết giao dịch là thông tin cá nhân và hạn chế tiếp cận như thông tin bí mật, mã hoá lưu/truyền theo Điều 4, 8. Thêm Qdrant phải bổ sung backup/khôi phục (Điều 22), log tập trung chống tự sửa/xoá (Điều 26), tài khoản dịch vụ có người chịu trách nhiệm, quản trị qua trung gian và quyền tối thiểu (Điều 28, 30). TT 09 hết hiệu lực một phần: Điều 25 bị bãi bỏ theo TT 50/2024, Điều 22 khoản 6. ([TT 09](https://vbpl.moj.gov.vn/nganhangnhanuoc/Pages/vbpq-van-ban-goc.aspx?ItemID=144532), [TT 50](https://vbpl.moj.gov.vn/nganhangnhanuoc/Pages/vbpq-toanvan.aspx?ItemID=171687))
 
 **Rollback:** giữ index/model cũ, chuyển bằng feature flag khi catch giảm; mục tiêu dưới một phút là đề xuất chưa diễn tập. Áp tombstone trước khi mở lại để tránh hồi sinh dữ liệu; exact trên tập nhỏ là đường dự phòng cần kiểm tải. PaySim mô phỏng, Cohere chỉ là proxy, 100K vector vừa RAM và closed loop đánh giá thấp đuôi. Chưa kiểm open loop, HA/failover, xoá vật lý hay production; chưa đủ bằng chứng triển khai đại trà.
+
+## Ghi chú dùng AI
+
+ChatGPT (Codex) hỗ trợ chạy benchmark, tổng hợp kết quả và soạn báo cáo. Các số liệu được đối chiếu với tệp kết quả do `lab.py` sinh.
